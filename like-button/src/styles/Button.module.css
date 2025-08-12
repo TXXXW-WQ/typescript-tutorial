@@ -1,0 +1,13 @@
+.button {
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+  font-size: 24px;
+  padding: 0;
+  background-color: red;
+  color: white;
+}
+
+.button:hover {
+  opacity: 0.7;
+}
