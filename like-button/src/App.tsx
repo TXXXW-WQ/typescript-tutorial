@@ -8,6 +8,7 @@ interface Todo{
   isCompleted: boolean;
 }
 function App() {
+  const ToDoList : Todo ;
   return (
     <div>
       <LikeButton />
